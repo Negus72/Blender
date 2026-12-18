@@ -1,0 +1,10 @@
+# Gli script devono avere fine riga Unix anche su Windows
+*.sh text eol=lf
+
+# File binari: git non prova a unirli o a cambiare i fine riga
+*.blend binary
+*.fbx binary
+*.glb binary
+*.png binary
+*.jpg binary
+*.exr binary

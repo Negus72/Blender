@@ -1,0 +1,12 @@
+# Non sincronizzare: impostazioni personali di Claude su questo PC
+.claude/settings.local.json
+# Segreti e file di sistema
+.env
+.env.*
+.DS_Store
+Thumbs.db
+
+# Copie di backup automatiche di Blender
+*.blend1
+*.blend2
+__pycache__/
